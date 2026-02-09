@@ -1,0 +1,26 @@
+ID,Role,Feedback Text,Sentiment (Manual Label)
+1,Data Analyst,"""The tasks were very practical. I loved using MySQL Workbench for the layoffs project.""",Positive
+2,Web Dev,"""Instructional videos on the LMS are clear, but I wish there were more live Q&A sessions.""",Neutral
+3,SQA Intern,"""Getting my certificate was a bit slow, but the learning journey was 10/10.""",Positive
+4,Python Intern,"""I found some of the task descriptions a bit vague. Hard for beginners to start.""",Negative
+5,Chatbot Dev,"""Integrating Dialogflow was a great challenge. This internship boosted my portfolio.""",Positive
+6,Data Analyst,"""The virtual environment is flexible. I managed it well alongside my university classes.""",Positive
+7,Graphic Design,"""Adobe Illustrator course was basic. Expected more advanced branding tasks.""",Neutral
+8,Machine Learning,"""Accuracy of the models I built was high. Great support from the portal team.""",Positive
+9,PHP Intern,"""Faced some bugs while submitting tasks on the portal. Frustrating experience.""",Negative
+10,Flutter Intern,"""Highly recommended! The project-based learning is better than just watching theory.""",Positive
+11,Data Science,"""The 2-month duration is perfect to learn the basics of data cleaning and EDA.""",Positive
+12,Cybersecurity,"""The SOC analyst course was free and very informative for a beginner like me.""",Positive
+13,UI/UX Intern,"""Figma tasks were fun, but I didn't get much feedback on my design choices.""",Neutral
+14,React Intern,"""Building interactive UIs was the best part. I feel much more confident now.""",Positive
+15,Social Media,"""I expected more strategy-related tasks. It was mostly just making posts.""",Negative
+16,Data Analyst,"""Using Power BI for the dashboard task was amazing. My first real dashboard!""",Positive
+17,Student,"""The registration process was easy, but I had to wait a week for my domain access.""",Neutral
+18,IT Intern,"""The gap between university theory and this practical work is huge. Glad I joined.""",Positive
+19,Python Intern,"""Some links in the LMS were broken. Needs better maintenance.""",Negative
+20,Machine Learning,"""The chatbot development project was very innovative. Loved the OpenAI integration.""",Positive
+21,Data Analyst,"""I am now working as an intern at Internee.pk and the culture is very supportive.""",Positive
+22,SQA Intern,"""I didn't like the automated grading system for some tasks. It felt too rigid.""",Negative
+23,Web Dev,"""The certificate adds great value to my LinkedIn profile. Already getting recruiter calls.""",Positive
+24,Graphic Design,"""Overall a good experience, though the community Discord could be more active.""",Neutral
+25,Data Science,"""Started from scratch and now I can handle large datasets. Thank you Internee.pk!""",Positive
